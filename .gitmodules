@@ -5,5 +5,4 @@
 [submodule "stanli"]
 	path = stanli
 	url = https://github.com/seantalts/stanli
-	branch = v0.42.0
-	subdir = r
+	branch = cran-source
